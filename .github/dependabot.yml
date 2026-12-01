@@ -8,3 +8,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    ignore:
+      # These mirror the versions Home Assistant's usb integration pins and
+      # move together with pytest-homeassistant-custom-component
+      - dependency-name: "aiousbwatcher"
+      - dependency-name: "serialx"
